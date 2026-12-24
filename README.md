@@ -1,11 +1,17 @@
-[![Models](https://img.shields.io/badge/Hugging%20Face-un--CNN-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/epics-lab/untrained-cnn)
-[![Paper](https://img.shields.io/badge/bioRxiv-2026.06.07.730652-B31B1B?style=flat-square)](https://www.biorxiv.org/content/10.64898/2026.06.07.730652v1)
-[![License](https://img.shields.io/badge/License-MIT-0A7BBB?style=flat-square)](https://github.com/epics-lab/untrained-cnn/blob/main/LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/epics-lab/untrained-cnn/blob/main/pyproject.toml)
-[![PyPI](https://img.shields.io/pypi/v/uncnn?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/uncnn/)
-[![Evaluated on BrainFMBench](https://img.shields.io/badge/evaluated_on-BrainFMBench-2e8b57)](https://www.epics-lab.ca/BrainFMBench/docs/models/simclr3d/)
+<h1 align="center">un-CNN</h1>
 
-# untrained-cnn
+<p align="center"><strong>An untrained 3D convolutional neural network for structural brain MRI feature extraction</strong></p>
+
+<p align="center">
+  <a href="https://www.biorxiv.org/content/10.64898/2026.06.07.730652v1"><img src="https://img.shields.io/badge/paper-bioRxiv-0b3d91?logo=adobeacrobatreader&logoColor=white" alt="Paper"></a>
+  <a href="https://huggingface.co/epics-lab/untrained-cnn"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-un--CNN-ffcc4d" alt="Hugging Face"></a>
+  <a href="https://www.epics-lab.ca/BrainFMBench/docs/models/uncnn/"><img src="https://img.shields.io/badge/evaluated_on-BrainFMBench-2e8b57" alt="Evaluated on BrainFMBench"></a>
+  <a href="https://pypi.org/project/uncnn/"><img src="https://img.shields.io/pypi/v/uncnn?logo=pypi&logoColor=white&color=3775A9" alt="PyPI"></a>
+  <a href="https://github.com/epics-lab/untrained-cnn/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/python-3.8%2B-3776AB?logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://github.com/epics-lab/untrained-cnn/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0A7BBB" alt="License"></a>
+</p>
+
+---
 
 This repository provides an implementation of **un-CNN**, an untrained 3D convolutional neural network used as a fixed feature extractor for structural brain MRI.
 
