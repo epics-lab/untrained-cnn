@@ -3,6 +3,7 @@
 [![License](https://img.shields.io/badge/License-MIT-0A7BBB?style=flat-square)](https://github.com/epics-lab/untrained-cnn/blob/main/LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/epics-lab/untrained-cnn/blob/main/pyproject.toml)
 [![PyPI](https://img.shields.io/pypi/v/uncnn?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/uncnn/)
+[![Evaluated on BrainFMBench](https://img.shields.io/badge/evaluated_on-BrainFMBench-2e8b57)](https://www.epics-lab.ca/BrainFMBench/docs/models/simclr3d/)
 
 # untrained-cnn
 
